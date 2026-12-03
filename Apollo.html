@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apollo – Líneas de voz | Deadlock español latino</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--tx:#1d1b18;--mu:#6b655c;--ac:#c28a14;--bd:#e3ded4}
+@media(prefers-color-scheme:dark){:root{--bg:#14120f;--card:#1e1b17;--tx:#efeae1;--mu:#a39b8e;--bd:#332e27}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,Segoe UI,Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 16px 60px}
+h1{margin:0 0 4px;font-size:30px}.sub{color:var(--mu);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;margin:0 0 18px}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+h2{font-size:18px;margin:0}
+.play{background:var(--ac);color:#fff;border:0;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;cursor:pointer}
+.play:hover{filter:brightness(1.1)}
+.line{padding:8px 12px;margin:8px 0;border-left:4px solid var(--bd);border-radius:4px}
+.line.me{border-color:var(--ac)}
+.sp{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mu);font-weight:700}
+.en{font-weight:600}.es{color:var(--mu)}
+.err{color:#c0392b;font-size:14px}
+footer{color:var(--mu);font-size:13px;margin-top:24px}a{color:var(--ac)}
+</style></head><body><main>
+<h1>Apollo</h1>
+<p class="sub">Voz original: Chester Rushing · Líneas de voz en inglés con traducción al español latino · <a href="Abrams.html">Ver a Abrams</a></p>
+<section class="card"><div class="head"><h2>Conversación 1: «El hijo de Mikhail»</h2>
+<button class="play" data-a="a0" aria-label="Reproducir audio en inglés">▶ Reproducir (EN)</button></div>
+<audio id="a0" preload="none" src="https://deadlock.wiki/Special:FilePath/abrams-apollo-01-full.mp3"></audio>
+<p class="err" id="e0" hidden>No se pudo cargar el audio. Ábrelo directo en la <a href="https://deadlock.wiki/Apollo/Voice_lines" target="_blank" rel="noopener">wiki</a>.</p>
+<div class="line them"><div class="sp">Abrams</div><div class="en">You&#x27;re Mikhail&#x27;s son, right?</div><div class="es">¿Eres el hijo de Mikhail, verdad?</div></div><div class="line me"><div class="sp">Apollo</div><div class="en">You know my father?</div><div class="es">¿Conoces a mi padre?</div></div><div class="line them"><div class="sp">Abrams</div><div class="en">Not personally, obviously... we, uh, we don&#x27;t exactly run in the same circles.</div><div class="es">Personalmente no, obvio... este, no nos movemos exactamente en los mismos círculos.</div></div><div class="line me"><div class="sp">Apollo</div><div class="en">We win today, and you will.</div><div class="es">Si ganamos hoy, lo harás.</div></div><div class="line them"><div class="sp">Abrams</div><div class="en">What if we lose?</div><div class="es">¿Y si perdemos?</div></div><div class="line me"><div class="sp">Apollo</div><div class="en">With the two of us working together, we only lose if the sun implodes.</div><div class="es">Con los dos trabajando juntos, solo perdemos si el sol implosiona.</div></div><div class="line them"><div class="sp">Abrams</div><div class="en">You&#x27;re confident.</div><div class="es">Qué confiado.</div></div><div class="line me"><div class="sp">Apollo</div><div class="en">Winners usually are.</div><div class="es">Los ganadores suelen serlo.</div></div></section><section class="card"><div class="head"><h2>Conversación 2: «Nueva York»</h2>
+<button class="play" data-a="a1" aria-label="Reproducir audio en inglés">▶ Reproducir (EN)</button></div>
+<audio id="a1" preload="none" src="https://deadlock.wiki/Special:FilePath/abrams-apollo-02-full.mp3"></audio>
+<p class="err" id="e1" hidden>No se pudo cargar el audio. Ábrelo directo en la <a href="https://deadlock.wiki/Apollo/Voice_lines" target="_blank" rel="noopener">wiki</a>.</p>
+<div class="line them"><div class="sp">Abrams</div><div class="en">How you like New York?</div><div class="es">¿Qué tal te parece Nueva York?</div></div><div class="line me"><div class="sp">Apollo</div><div class="en">It&#x27;s not Ixia, but it&#x27;s tolerable.</div><div class="es">No es Ixia, pero es tolerable.</div></div><div class="line them"><div class="sp">Abrams</div><div class="en">Tolerable?</div><div class="es">¿Tolerable?</div></div><div class="line me"><div class="sp">Apollo</div><div class="en">I&#x27;m here because my father asked me to be, not because I want to... But, only a fool doesn&#x27;t make the most out of every opportunity.</div><div class="es">Estoy aquí porque mi padre me lo pidió, no porque yo quiera... Pero solo un tonto no aprovecha cada oportunidad.</div></div></section>
+<footer>Textos y audios: <a href="https://deadlock.wiki/Apollo/Voice_lines" target="_blank" rel="noopener">The Deadlock Wiki</a> (CC BY-NC-SA). Los audios se cargan desde la wiki, se necesita internet. Proyecto de fans sin fines de lucro; los personajes pertenecen a Valve.</footer>
+</main>
+<script>
+document.querySelectorAll('.play').forEach(function(b,i){
+ var a=document.getElementById(b.dataset.a), e=document.getElementById('e'+i);
+ a.addEventListener('error',function(){e.hidden=false;b.textContent='▶ Reproducir (EN)'});
+ a.addEventListener('ended',function(){b.textContent='▶ Reproducir (EN)'});
+ b.addEventListener('click',function(){
+  document.querySelectorAll('audio').forEach(function(x){if(x!==a){x.pause()}});
+  document.querySelectorAll('.play').forEach(function(x){x.textContent='▶ Reproducir (EN)'});
+  if(a.paused){e.hidden=true;a.play().then(function(){b.textContent='⏸ Pausar'}).catch(function(){e.hidden=false})}
+  else{a.pause()}
+ });
+});
+</script></body></html>
